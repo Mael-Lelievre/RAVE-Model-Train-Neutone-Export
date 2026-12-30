@@ -13,5 +13,5 @@ Music2Latent is used to obtain a latent representation of an audio file.
 
 This project is distributed under the MIT licence.
 
-For further information, please refer to the [LICENSE](./LICENSE) file.
+For further information, please refer to the [LICENSE](./LICENSE.md) file.
 
